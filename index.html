@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Учебный сайт-портфолио футбольного клуба «Спартак» — история, атмосфера и галерея.">
+  <title>Спартак — больше, чем футбол</title>
+  <link rel="icon" href="assets/crest.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="На главную">
+      <img src="assets/crest.svg" alt="" class="brand-mark">
+      <span>СПАРТАК<span class="brand-dot">.</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#home">Главная</a>
+      <a href="#about">О клубе</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-pattern"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> МОСКВА · С 1922 ГОДА</p>
+        <h1>БОЛЬШЕ,<br><em>ЧЕМ ФУТБОЛ.</em></h1>
+        <p class="hero-copy">История, характер и энергия команды, для которой красно-белые цвета стали символом единства.</p>
+        <a class="button" href="#about">Узнать о клубе <span>↘</span></a>
+      </div>
+      <div class="hero-side">КРАСНО-БЕЛЫЕ<br>НАВСЕГДА</div>
+      <div class="hero-number">1922</div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="section-kicker">01 / О КЛУБЕ</div>
+      <div class="intro-grid">
+        <h2>ИСТОРИЯ,<br><span>КОТОРАЯ</span><br>ОБЪЕДИНЯЕТ.</h2>
+        <div class="intro-text">
+          <p>«Спартак» — один из самых узнаваемых футбольных клубов России. Его история связана с яркими матчами, большими победами и поколениями болельщиков, которые поддерживают команду в любой ситуации.</p>
+          <p>Красно-белая символика давно стала частью футбольной культуры. Для поклонников клуба это не просто цвета формы, а знак принадлежности к большому сообществу, в котором ценят характер, самоотдачу и верность команде.</p>
+          <div class="stat-row">
+            <div><strong>1922</strong><small>год основания</small></div>
+            <div><strong>Москва</strong><small>родной город</small></div>
+            <div><strong>⚽</strong><small>игра миллионов</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="values">
+      <div class="values-inner">
+        <div class="section-kicker light">02 / НАШИ ЦЕННОСТИ</div>
+        <div class="values-grid">
+          <article><span>01</span><h3>ХАРАКТЕР</h3><p>Бороться до финального свистка и не сдаваться перед трудностями.</p></article>
+          <article><span>02</span><h3>ЕДИНСТВО</h3><p>Команда, болельщики и город — одна большая футбольная семья.</p></article>
+          <article><span>03</span><h3>ТРАДИЦИИ</h3><p>Уважать историю клуба и создавать новые памятные моменты.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section" id="gallery">
+      <div class="section-kicker">03 / ГАЛЕРЕЯ</div>
+      <div class="section-heading">
+        <h2>АТМОСФЕРА<br><span>КРАСНО-БЕЛЫХ.</span></h2>
+        <p>Футбол — это эмоции, движение и люди на трибунах.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-card gallery-large">
+          <img src="assets/stadium.svg" alt="Иллюстрация футбольного стадиона под вечерним небом">
+          <figcaption><span>01</span> ДОМ КОМАНДЫ</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="assets/ivan-bochkarev.jpg" alt="Автор учебного проекта Иван Бочкарёв">
+          <figcaption><span>02</span> АВТОР ПРОЕКТА</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="assets/fans.svg" alt="Иллюстрация футбольных болельщиков на трибуне">
+          <figcaption><span>03</span> ЭНЕРГИЯ ТРИБУН</figcaption>
+        </figure>
+      </div>
+      <p class="gallery-note">В галерее использованы тематические SVG-иллюстрации и оригинальная фотография автора проекта.</p>
+    </section>
+
+    <section class="contact" id="contacts">
+      <div class="contact-inner">
+        <div>
+          <div class="section-kicker light">04 / ОБРАТНАЯ СВЯЗЬ</div>
+          <h2>ЕСТЬ ЧТО<br><em>СКАЗАТЬ?</em></h2>
+          <p class="contact-copy">Оставьте сообщение — форма проверит заполнение и корректность адреса электронной почты.</p>
+          <div class="contact-links">
+            <a href="mailto:bochkarevivan2009@gmail.com">bochkarevivan2009@gmail.com</a>
+            <a href="tel:+79818575404">+7 (981) 857-54-04</a>
+          </div>
+        </div>
+        <form id="contact-form" novalidate>
+          <label for="name">Имя</label>
+          <input id="name" name="name" type="text" placeholder="Как к вам обращаться?" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" required>
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" rows="4" placeholder="Напишите ваше сообщение..." required></textarea>
+          <button class="button button-light" type="submit">Отправить <span>↗</span></button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><img src="assets/crest.svg" alt="" class="brand-mark"><span>СПАРТАК<span class="brand-dot">.</span></span></a>
+    <p>Учебный неофициальный проект · 2026</p>
+    <div class="socials">
+      <a href="https://vk.com/" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте">VK</a>
+      <a href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram">TG</a>
+    </div>
+    <a class="back-top" href="#home" aria-label="Наверх">↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
